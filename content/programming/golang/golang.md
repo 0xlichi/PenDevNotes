@@ -1,10 +1,29 @@
+---
+title: "Golang programming notes"
+description: "Comprehensive Go programming notes inspired by some of the best Go books."
+category: "Programming"
+tags: ['programming', 'golang']
+date: "24-12-2026"
+---
+
 # The Ultimate Go Programming Book
 
 **From first program to production concurrency, networking, and performance**
 
 A single-file study book that merges the ideas of six Go books into one learning path, then adds what changed in Go after those books were written.
 
-***
+---
+
+# Credits
+
+1. **Effective Concurrency in Go** — Burak Serdar
+2. **Go Cookbook: Expert Solutions for Commonly Needed Go Tasks** — Aaron Torres
+3. **Go Standard Library Cookbook** — Radomir Sohlich
+4. **Learn Concurrent Programming with Go** — James Cutajar
+5. **Learning Go: An Idiomatic Approach to Real-World Go Programming** — Jon Bodner
+6. **Network Programming with Go: Essential Skills for Using and Securing Networks** — Jan Newmarch
+
+---
 
 ## Table of Contents
 
