@@ -22,7 +22,7 @@ export function SiteHeader() {
         </Link>
 
         <div className="flex items-center gap-3 lg:translate-x-3">
-          <nav className="hidden items-center gap-6 text-sm font-medium text-[#6b5940] sm:flex">
+          <nav className="flex items-center gap-3 text-xs font-medium text-[#6b5940] sm:gap-6 sm:text-sm">
             <NavLink href="/categories">Categories</NavLink>
             <NavLink href="/tags">Tags</NavLink>
           </nav>

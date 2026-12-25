@@ -586,13 +586,34 @@ html {
 
 @media (max-width: 639px) {
   .prose-doc {
-    font-size: 1.2rem;
+    font-size: 1rem;
+    line-height: 1.75;
   }
 
   .prose-doc pre {
     margin-inline: -0.25rem;
     border-radius: 0.65rem;
   }
+}
+
+@media (max-width: 767px) {
+  .note-page-layout { width: 100%; max-width: 100%; margin-inline: 0; gap: 2rem; }
+  .note-page-layout article { min-width: 0; }
+  .note-page-layout h1 { font-size: clamp(1.8rem, 8vw, 2.5rem); overflow-wrap: anywhere; }
+  .preview-content { padding: 1rem; }
+  .preview-scroll { min-width: 0; }
+  .prose-doc { font-size: 1rem; }
+}
+
+/* Keep wide authored content usable on narrow screens without expanding the page. */
+@media (max-width: 767px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  main { min-width: 0; }
+  .prose-doc img, .prose-doc video, .prose-doc iframe { max-width: 100%; height: auto; }
+  .prose-doc table { display: block; width: 100%; overflow-x: auto; }
+  .prose-doc pre { max-width: 100%; overflow-x: auto; }
+  .mermaid-diagram { justify-content: flex-start; padding: 0.75rem; }
+  .mermaid-diagram svg { max-width: none; }
 }
 
 .toc-scroll::-webkit-scrollbar {
